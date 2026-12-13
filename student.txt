@@ -1,0 +1,4 @@
+no:1021
+name:santhiya
+Course: Data Analytics
+Mark: 85

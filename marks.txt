@@ -1,0 +1,4 @@
+no:1022
+name:varsha
+course:data analytics
+mark:96
